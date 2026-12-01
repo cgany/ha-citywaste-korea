@@ -1,4 +1,4 @@
-# CityWaste Korea (HACS)
+# CityWaste Korea
 
 Home Assistant custom integration for Korean apartment waste collection schedules.
 
